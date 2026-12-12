@@ -49,19 +49,7 @@ No package manager, framework, or build step is required.
 
 ### Live Site
 
-_Add the deployed website URL here after publishing._
-
-<!-- ### Run locally
-
-Open `index.html` in a browser, or serve the project directory locally. For example, with Python installed:
-
-```bash
-python -m http.server 8000
-```
-
-Then open [http://localhost:8000](http://localhost:8000).
-
-Alternatively, open the project folder in Visual Studio Code and use the Live Server extension. -->
+[AUTO Hassan Live_](https://hamdouch-09.github.io/AUTO-Hassan/)
 
 ## Project Structure
 
