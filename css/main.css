@@ -1,0 +1,27 @@
+:root {
+  --surface: #ffffff;
+  --blue: #1f4d8a;
+}
+
+/* Smooth transitions and animations */
+a {
+  transition: all 0.3s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--blue);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--blue);
+}
